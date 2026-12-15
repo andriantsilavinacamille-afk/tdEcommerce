@@ -36,7 +36,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` |ETU004661  |chat| `terminé`| |
 | 1 | Table `categorie`, menu issu de la base |ETU004661  | | `terminé`| |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
+| 2 | Table `produit`, liste des produits d'une catégorie |ETU005054 | |  `terminé` | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
