@@ -12,8 +12,9 @@
                         <!-- ***** Menu Start ***** -->
                         <ul class="nav">
                             <li class="scroll-to-section"><a href="/" class="active">Home</a></li>
-                            <?php /* ETAPE 1 : remplacer ces 3 <li> par un foreach sur $categories
-                                     (lien : /categorie/<id>) */ ?>
+                            <?php foreach ($categories as $categorie): ?>
+                                <li class="scroll-to-section"><a href="/categorie/<?= $categorie['id'] ?>"><?= $categorie['nom'] ?></a></li>
+                            <?php endforeach; ?>
                             <li class="scroll-to-section"><a href="/#men">Men's</a></li>
                             <li class="scroll-to-section"><a href="/#women">Women's</a></li>
                             <li class="scroll-to-section"><a href="/#kids">Kid's</a></li>

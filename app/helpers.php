@@ -1,4 +1,5 @@
 <?php
+require_once __DIR__ . '/models/categorie.php';
 // app/helpers.php : fonctions communes aux routes
 
 /**
@@ -10,7 +11,7 @@
 function page(string $vue, array $donnees = []): void
 {
     // ETAPE 1 : remplacer par  $categories = liste_categories();
-    $categories = [];
+    $categories =liste_categories();
 
     Flight::render('partials/header', ['categories' => $categories], 'header');
     Flight::render('partials/footer', [], 'footer');
