@@ -10,18 +10,18 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe |19 |
+| Date du TD | 15/12/2026|
+| Dépôt Git (URL) | https://github.com/andriantsilavinacamille-afk/tdEcommerce.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant |https://github.com/andriantsilavinacamille-afk/tdEcommerce.git |
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
+| 1 | ANDIANTSILAVINA |Fanilosoa Camille |ETU004661 |andriantsilavinacamille@gmail.com |Camille05 |
 | 2 | | | | | |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
