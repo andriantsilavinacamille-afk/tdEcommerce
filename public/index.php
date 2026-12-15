@@ -10,6 +10,7 @@ if (PHP_SAPI === 'cli-server') {
 }
 require __DIR__ . '/../vendor/autoload.php';
 require __DIR__ . '/../app/helpers.php';
+require_once __DIR__ . '/models/produits.php';
 
 // Dossier des vues
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -23,6 +24,11 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 // Accueil
 Flight::route('/', function () {
     page('home', ['titre' => 'Accueil']);
+});
+
+Flight::route('/categorie/@id:[0-9]+', function ($id) {
+    $produits = produits_par_categorie($id);
+    page('produits', ['produits' => $produits]);
 });
 
 Flight::start();
