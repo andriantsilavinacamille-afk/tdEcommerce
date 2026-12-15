@@ -1,0 +1,19 @@
+<?php
+// app/helpers.php : fonctions communes aux routes
+
+/**
+ * Rend une page complète : header + contenu + footer injectés dans le layout.
+ *
+ * @param string $vue     nom de la vue de contenu (ex. 'home', 'produits', 'fiche')
+ * @param array  $donnees variables transmises à la vue (ex. ['produits' => $produits])
+ */
+function page(string $vue, array $donnees = []): void
+{
+    // ETAPE 1 : remplacer par  $categories = liste_categories();
+    $categories = [];
+
+    Flight::render('partials/header', ['categories' => $categories], 'header');
+    Flight::render('partials/footer', [], 'footer');
+    Flight::render($vue, $donnees, 'contenu');
+    Flight::render('layout', ['titre' => $donnees['titre'] ?? 'Hexashop']);
+}
