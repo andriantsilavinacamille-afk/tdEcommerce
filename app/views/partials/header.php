@@ -15,10 +15,6 @@
                             <?php foreach ($categories as $categorie): ?>
                                 <li class="scroll-to-section"><a href="/categorie/<?= $categorie['id'] ?>"><?= $categorie['nom'] ?></a></li>
                             <?php endforeach; ?>
-                            <li class="scroll-to-section"><a href="/#men">Men's</a></li>
-                            <li class="scroll-to-section"><a href="/#women">Women's</a></li>
-                            <li class="scroll-to-section"><a href="/#kids">Kid's</a></li>
-                            <li class="scroll-to-section"><a href="/#explore">Explore</a></li>
                         </ul>
                         <a class='menu-trigger'>
                             <span>Menu</span>
