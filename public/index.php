@@ -9,8 +9,9 @@ if (PHP_SAPI === 'cli-server') {
     }
 }
 require __DIR__ . '/../vendor/autoload.php';
-require __DIR__ . '/../app/config/route.php';
+require_once __DIR__ . '/../app/models/categorie.php';
 require_once __DIR__ . '/../app/models/produits.php';
+require __DIR__ . '/../app/config/route.php';
 
 // Dossier des vues
 Flight::set('flight.views.path', __DIR__ . '/../app/views');
@@ -23,12 +24,18 @@ Flight::register('db', 'PDO', ['sqlite:' . __DIR__ . '/../data/shop.db'], functi
 
 // Accueil
 Flight::route('/', function () {
-    page('home', ['titre' => 'Accueil']);
+    Flight::render('partials/header', ['categories' => liste_categories()], 'header');
+    Flight::render('partials/footer', [], 'footer');
+    Flight::render('home', [], 'contenu');
+    Flight::render('layout', ['titre' => 'Accueil']);
 });
 
 Flight::route('/categorie/@id:[0-9]+', function ($id) {
     $produits = produits_par_categorie($id);
-    page('produits', ['produits' => $produits]);
+    Flight::render('partials/header', ['categories' => liste_categories()], 'header');
+    Flight::render('partials/footer', [], 'footer');
+    Flight::render('produits', ['produits' => $produits], 'contenu');
+    Flight::render('layout', ['titre' => 'Produits']);
 });
 
 Flight::start();

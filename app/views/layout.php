@@ -58,6 +58,7 @@
 
     <!-- Global Init -->
     <script src="/assets/js/custom.js"></script>
+    <script src="/assets/js/quantity.js"></script>
 
   </body>
 </html>

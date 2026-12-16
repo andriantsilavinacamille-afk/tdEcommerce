@@ -16,3 +16,8 @@ function fiche_produit(int $id): ?array
     $st->execute([$id]);
     return $st->fetch() ?: null;
 }
+
+function photos_produit(int $id): array
+{
+    return [];
+}
