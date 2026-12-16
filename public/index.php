@@ -9,8 +9,8 @@ if (PHP_SAPI === 'cli-server') {
     }
 }
 require __DIR__ . '/../vendor/autoload.php';
-require __DIR__ . '/../app/helpers.php';
-require_once __DIR__ . '/models/produits.php';
+require __DIR__ . '/../app/config/route.php';
+require_once __DIR__ . '/../app/models/produits.php';
 
 // Dossier des vues
 Flight::set('flight.views.path', __DIR__ . '/../app/views');

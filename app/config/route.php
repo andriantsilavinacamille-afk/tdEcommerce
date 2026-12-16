@@ -1,5 +1,5 @@
 <?php
-require_once __DIR__ . '/models/categorie.php';
+require_once __DIR__ . '/../models/categorie.php';
 // app/helpers.php : fonctions communes aux routes
 
 /**
@@ -20,4 +20,4 @@ function page(string $vue, array $donnees = []): void
 
 }
 
-
+Flight::render('');
