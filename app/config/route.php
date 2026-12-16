@@ -20,4 +20,16 @@ function page(string $vue, array $donnees = []): void
 
 }
 
-Flight::render('');
+Flight::route('/categorie/@id:[0-9]+', function ($id) {
+    $categorie = trouver_categorie((int) $id);
+    if (!$categorie) {
+        Flight::notFound();
+        return;
+    }
+    page('produits', [
+        'titre'     => $categorie['nom'],
+        'categorie' => $categorie,
+        'produits'  => produits_par_categorie((int) $id),
+    ]);
+});
+
