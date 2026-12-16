@@ -4,7 +4,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="inner-content">
-                    <h2><?= e($categorie['nom']) ?></h2>
+                    <h2><?= $categorie['nom'] ?></h2>
                     <span><?= count($produits) ?> produit<?= count($produits) > 1 ? 's' : '' ?> dans cette catégorie</span>
                 </div>
             </div>
@@ -18,7 +18,7 @@
         <div class="row">
             <div class="col-lg-12">
                 <div class="section-heading">
-                    <h2><?= e($categorie['nom']) ?> Latest Products</h2>
+                    <h2><?= $categorie['nom'] ?> Latest Products</h2>
                     <span>Check out all of our products.</span>
                 </div>
             </div>
@@ -41,13 +41,13 @@
                                 <li><a href="/produit/<?= (int) $p['id'] ?>"><i class="fa fa-shopping-cart"></i></a></li>
                             </ul>
                         </div>
-                        <a href="/produit/<?= (int) $p['id'] ?>"><img src="<?= e(url_photo($p['photo'])) ?>" alt="<?= e($p['nom']) ?>"></a>
+                        <a href="/produit/<?= (int) $p['id'] ?>"><img src="/assets/images/<?= htmlspecialchars($p['photo'], ENT_QUOTES, 'UTF-8') ?>" alt="<?= htmlspecialchars($p['nom'], ENT_QUOTES, 'UTF-8') ?>"></a>
                     </div>
                     <div class="down-content">
-                        <h4><?= e($p['nom']) ?></h4>
-                        <span><?= e(prix($p['prix'])) ?></span>
+                        <h4><?= $p['nom'] ?></h4>
+                        <span><?= $p['prix'] ?></span>
                         <ul class="stars">
-                            <?= etoiles((int) $p['note']) ?>
+                            <?= str_repeat('<li><i class="fa fa-star"></i></li>',(int) $p['note']) ?>
                         </ul>
                     </div>
                 </div>

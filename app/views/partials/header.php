@@ -13,7 +13,7 @@
                         <ul class="nav">
                             <li class="scroll-to-section"><a href="/" class="active">Home</a></li>
                             <?php foreach ($categories as $categorie): ?>
-                                <li class="scroll-to-section"><a href="/categorie/@<?= $categorie['id'] ?>"><?= $categorie['nom'] ?></a></li>
+                                <li class="scroll-to-section"><a href="/categorie/<?= $categorie['id'] ?>"><?= $categorie['nom'] ?></a></li>
                             <?php endforeach; ?>
                         </ul>
                         <a class='menu-trigger'>
